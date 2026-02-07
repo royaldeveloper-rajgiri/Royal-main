@@ -1,7 +1,4 @@
-Perfect — here’s a **clean, professional `README.md`** you can directly use on **GitHub** for **Royal – Face and Body Rig Solver** 👑
-(It’s written like a real open-source project README.)
 
----
 
 ```md
 # Royal – Face and Body Rig Solver 👑
