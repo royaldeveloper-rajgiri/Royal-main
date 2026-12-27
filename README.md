@@ -1,6 +1,5 @@
+> **Attribution:** This is a learning/demo project built on [Kalidokit](https://github.com/yeemachine/kalidokit) by yeemachine (MIT License), with MediaPipe for tracking and the Live2D "Hiyori" sample model. The rig-solving library is yeemachine's work; my part is the demo page customisation. Please star the original project.
 
-
-```md
 # Royal – Face and Body Rig Solver 👑
 
 Royal – Face and Body Rig Solver is a **real-time facial, body, and hand rig solving system** built for web-based animation, VTubing, and motion capture applications.  
@@ -53,7 +52,7 @@ royal-face-body-rig-solver/
 
 ### 1️⃣ Clone the Repository
 ```bash
-git clone https://github.com/yourusername/royal-face-body-rig-solver.git
+git clone https://github.com/royaldeveloper-rajgiri/Royal-main.git
 cd royal-face-body-rig-solver
 ````
 
@@ -143,11 +142,4 @@ If you like this project, give it a ⭐ on GitHub and share it with the communit
 ---
 
 If you want, I can also:
-- 🔥 Customize this README with **your name / GitHub username**
-- 🧑‍🎤 Add **VTuber / VRM instructions**
-- 🎨 Add **screenshots & badges**
-- 🌐 Write a **project description for GitHub repo page**
-
-Just tell me 😄
-```
 
